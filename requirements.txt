@@ -1,0 +1,27 @@
+# LLM Eval Tracker — Python Dependencies
+# Python 3.10+ required
+# Install with: pip install -r requirements.txt
+
+# ── Dataset ───────────────────────────────────────────────────
+datasets>=2.18.0
+huggingface_hub>=0.21.0
+
+# ── Data processing ───────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.26.0
+
+# ── API clients ───────────────────────────────────────────────
+openai>=1.12.0           # gpt4o-mini + gpt-5.3
+google-genai>=1.0.0      # gemini-3-flash
+anthropic>=0.20.0        # optional (test_apis.py only)
+
+# ── ML / statistics ───────────────────────────────────────────
+scikit-learn>=1.4.0      # Cohen's Kappa
+scipy>=1.12.0            # Spearman correlation
+
+# ── Dashboard ─────────────────────────────────────────────────
+streamlit>=1.32.0
+plotly>=5.20.0
+
+# ── Utilities ─────────────────────────────────────────────────
+python-dotenv>=1.0.0

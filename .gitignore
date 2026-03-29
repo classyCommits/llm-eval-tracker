@@ -1,0 +1,28 @@
+ironment
+.env
+venv/
+
+# Database (too large + contains your data)
+db/
+
+# Raw data
+data/raw/
+data/processed/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Scripts to hide (extra/helper scripts)
+scripts/04b_score_gemini.py
+scripts/04c_json_to_sqlite.py
+scripts/04c_manual_judge.py
+scripts/04d_export_missing.py
+scripts/test-api.py
+scripts/test.py
+
+# Manual scoring files (hide the source)
+exports/manual_scoring_output_gemini.json
+exports/manual_scoring_output_gpt.json

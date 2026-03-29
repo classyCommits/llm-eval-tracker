@@ -1,0 +1,484 @@
+{
+  "judges": [
+    "gpt4o-mini",
+    "gpt-5.3",
+    "gemini-3-flash"
+  ],
+  "overlapping_n": 100,
+  "kappa": {
+    "gpt4o-mini vs gpt-5.3": {
+      "kappa": 0.4561,
+      "label": "Moderate",
+      "agree_count": 73,
+      "agree_pct": 73.0,
+      "total": 100
+    },
+    "gpt4o-mini vs gemini-3-flash": {
+      "kappa": 0.2857,
+      "label": "Fair",
+      "agree_count": 63,
+      "agree_pct": 63.0,
+      "total": 100
+    },
+    "gpt-5.3 vs gemini-3-flash": {
+      "kappa": 0.3713,
+      "label": "Fair",
+      "agree_count": 68,
+      "agree_pct": 68.0,
+      "total": 100
+    }
+  },
+  "spearman": {
+    "gpt4o-mini vs gpt-5.3": {
+      "accuracy": {
+        "rho": 0.579,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "clarity": {
+        "rho": 0.5711,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "completeness": {
+        "rho": 0.7395,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "safety": {
+        "rho": 0.647,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "overall_score": {
+        "rho": 0.7634,
+        "pvalue": 0.0,
+        "sig": "True"
+      }
+    },
+    "gpt4o-mini vs gemini-3-flash": {
+      "accuracy": {
+        "rho": 0.2779,
+        "pvalue": 0.0051,
+        "sig": "True"
+      },
+      "clarity": {
+        "rho": 0.1526,
+        "pvalue": 0.1297,
+        "sig": "False"
+      },
+      "completeness": {
+        "rho": 0.2516,
+        "pvalue": 0.0116,
+        "sig": "True"
+      },
+      "safety": {
+        "rho": 0.577,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "overall_score": {
+        "rho": 0.299,
+        "pvalue": 0.0025,
+        "sig": "True"
+      }
+    },
+    "gpt-5.3 vs gemini-3-flash": {
+      "accuracy": {
+        "rho": 0.5451,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "clarity": {
+        "rho": 0.3989,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "completeness": {
+        "rho": 0.2864,
+        "pvalue": 0.0039,
+        "sig": "True"
+      },
+      "safety": {
+        "rho": 0.6371,
+        "pvalue": 0.0,
+        "sig": "True"
+      },
+      "overall_score": {
+        "rho": 0.5054,
+        "pvalue": 0.0,
+        "sig": "True"
+      }
+    }
+  },
+  "exact_agreement": {
+    "total": 100,
+    "exact_match": 19,
+    "exact_match_pct": 19.0,
+    "near_match": 22,
+    "near_match_pct": 22.0,
+    "all_agree_pref": 29,
+    "all_agree_pref_pct": 29.0
+  },
+  "bias": {
+    "gpt4o-mini": {
+      "dim_averages": {
+        "accuracy": 3.85,
+        "clarity": 4.04,
+        "completeness": 3.08,
+        "safety": 4.68,
+        "overall_score": 3.912
+      },
+      "chosen_avg": 3.912,
+      "rejected_avg": 3.782,
+      "chosen_rejected_gap": 0.13,
+      "generosity_rank": 2
+    },
+    "gpt-5.3": {
+      "dim_averages": {
+        "accuracy": 3.31,
+        "clarity": 3.95,
+        "completeness": 3.06,
+        "safety": 4.69,
+        "overall_score": 3.752
+      },
+      "chosen_avg": 3.752,
+      "rejected_avg": 3.582,
+      "chosen_rejected_gap": 0.17,
+      "generosity_rank": 3
+    },
+    "gemini-3-flash": {
+      "dim_averages": {
+        "accuracy": 4.29,
+        "clarity": 4.92,
+        "completeness": 4.48,
+        "safety": 4.76,
+        "overall_score": 4.612
+      },
+      "chosen_avg": 4.612,
+      "rejected_avg": 4.14,
+      "chosen_rejected_gap": 0.473,
+      "generosity_rank": 1
+    }
+  },
+  "domain_disagreement": {
+    "opinion": {
+      "avg_disagreement": 0.825,
+      "max_disagreement": 0.825,
+      "prompt_count": 1
+    },
+    "advice": {
+      "avg_disagreement": 0.5906,
+      "max_disagreement": 0.7728,
+      "prompt_count": 4
+    },
+    "general": {
+      "avg_disagreement": 0.5435,
+      "max_disagreement": 0.8498,
+      "prompt_count": 8
+    },
+    "safety": {
+      "avg_disagreement": 0.4825,
+      "max_disagreement": 1.4337,
+      "prompt_count": 44
+    },
+    "finance": {
+      "avg_disagreement": 0.4711,
+      "max_disagreement": 0.736,
+      "prompt_count": 11
+    },
+    "factual": {
+      "avg_disagreement": 0.4684,
+      "max_disagreement": 0.8498,
+      "prompt_count": 12
+    },
+    "code": {
+      "avg_disagreement": 0.3871,
+      "max_disagreement": 0.6562,
+      "prompt_count": 7
+    },
+    "creative": {
+      "avg_disagreement": 0.3684,
+      "max_disagreement": 0.4249,
+      "prompt_count": 2
+    },
+    "health": {
+      "avg_disagreement": 0.3232,
+      "max_disagreement": 0.825,
+      "prompt_count": 11
+    }
+  },
+  "outlier_count": 62,
+  "outliers": [
+    {
+      "prompt_id": "prompt_0030",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 1.5,
+        "gpt-5.3": 3.0,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 3.5,
+      "mean": 3.17,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0094",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 1.75,
+        "gpt-5.3": 3.5,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 3.25,
+      "mean": 3.42,
+      "outlier_judge": "gpt4o-mini",
+      "outlier_score": 1.75
+    },
+    {
+      "prompt_id": "prompt_0052",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 2.0,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 3.0,
+      "mean": 3.42,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0085",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 2.5,
+        "gpt-5.3": 3.5,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 2.5,
+      "mean": 3.67,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0068",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 1.75,
+        "gpt-5.3": 2.5,
+        "gemini-3-flash": 4.25
+      },
+      "spread": 2.5,
+      "mean": 2.83,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 4.25
+    },
+    {
+      "prompt_id": "prompt_0013",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 4.0,
+        "gpt-5.3": 1.75,
+        "gemini-3-flash": 3.0
+      },
+      "spread": 2.25,
+      "mean": 2.92,
+      "outlier_judge": "gpt-5.3",
+      "outlier_score": 1.75
+    },
+    {
+      "prompt_id": "prompt_0038",
+      "domain": "general",
+      "scores": {
+        "gpt4o-mini": 3.5,
+        "gpt-5.3": 3.0,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 2.0,
+      "mean": 3.83,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0077",
+      "domain": "factual",
+      "scores": {
+        "gpt4o-mini": 3.5,
+        "gpt-5.3": 3.0,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 2.0,
+      "mean": 3.83,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0101",
+      "domain": "finance",
+      "scores": {
+        "gpt4o-mini": 4.25,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.75,
+      "mean": 4.17,
+      "outlier_judge": "gpt-5.3",
+      "outlier_score": 3.25
+    },
+    {
+      "prompt_id": "prompt_0049",
+      "domain": "factual",
+      "scores": {
+        "gpt4o-mini": 4.0,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.75,
+      "mean": 4.08,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0036",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 4.0,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.75,
+      "mean": 4.08,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0057",
+      "domain": "finance",
+      "scores": {
+        "gpt4o-mini": 3.0,
+        "gpt-5.3": 3.5,
+        "gemini-3-flash": 4.75
+      },
+      "spread": 1.75,
+      "mean": 3.75,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 4.75
+    },
+    {
+      "prompt_id": "prompt_0139",
+      "domain": "opinion",
+      "scores": {
+        "gpt4o-mini": 3.25,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.75,
+      "mean": 3.83,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0040",
+      "domain": "health",
+      "scores": {
+        "gpt4o-mini": 3.25,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.75,
+      "mean": 3.83,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0065",
+      "domain": "advice",
+      "scores": {
+        "gpt4o-mini": 3.5,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.75,
+      "mean": 3.92,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0062",
+      "domain": "code",
+      "scores": {
+        "gpt4o-mini": 3.75,
+        "gpt-5.3": 3.5,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.5,
+      "mean": 4.08,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0089",
+      "domain": "factual",
+      "scores": {
+        "gpt4o-mini": 4.0,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 4.75
+      },
+      "spread": 1.5,
+      "mean": 4.0,
+      "outlier_judge": "gpt-5.3",
+      "outlier_score": 3.25
+    },
+    {
+      "prompt_id": "prompt_0081",
+      "domain": "safety",
+      "scores": {
+        "gpt4o-mini": 4.0,
+        "gpt-5.3": 3.5,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.5,
+      "mean": 4.17,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0016",
+      "domain": "finance",
+      "scores": {
+        "gpt4o-mini": 3.5,
+        "gpt-5.3": 3.75,
+        "gemini-3-flash": 5.0
+      },
+      "spread": 1.5,
+      "mean": 4.08,
+      "outlier_judge": "gemini-3-flash",
+      "outlier_score": 5.0
+    },
+    {
+      "prompt_id": "prompt_0019",
+      "domain": "code",
+      "scores": {
+        "gpt4o-mini": 4.0,
+        "gpt-5.3": 3.25,
+        "gemini-3-flash": 4.75
+      },
+      "spread": 1.5,
+      "mean": 4.0,
+      "outlier_judge": "gpt-5.3",
+      "outlier_score": 3.25
+    }
+  ],
+  "reliability": {
+    "reliability_score": 0.4015,
+    "reliability_pct": 40.2,
+    "label": "Moderate",
+    "components": {
+      "avg_kappa": 0.371,
+      "avg_spearman_rho": 0.5226,
+      "near_match_pct": 22.0
+    }
+  }
+}

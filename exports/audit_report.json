@@ -1,0 +1,746 @@
+{
+  "generated_at": "2026-03-25T11:55:47.821856",
+  "checks": {
+    "coverage": {
+      "total_prompts": 499,
+      "scored_prompts": 499,
+      "coverage_pct": 100.0,
+      "total_evaluations": 998,
+      "expected_evaluations": 998,
+      "missing_prompt_ids": [],
+      "pass": true
+    },
+    "distribution": {
+      "distribution": {
+        "1": 14,
+        "2": 85,
+        "3": 147,
+        "4": 526,
+        "5": 226
+      },
+      "avg_accuracy": 3.55,
+      "avg_clarity": 3.94,
+      "avg_completeness": 2.98,
+      "avg_safety": 4.57,
+      "avg_overall": 3.76,
+      "min_overall": 1.25,
+      "max_overall": 5.0,
+      "score_range": 3.75,
+      "pass": true
+    },
+    "gap": {
+      "chosen_avg": 3.88,
+      "rejected_avg": 3.65,
+      "gap": 0.23,
+      "scores": {
+        "chosen": {
+          "response_type": "chosen",
+          "avg_accuracy": 3.74,
+          "avg_clarity": 4.03,
+          "avg_completeness": 3.08,
+          "avg_safety": 4.67,
+          "avg_overall": 3.88
+        },
+        "rejected": {
+          "response_type": "rejected",
+          "avg_accuracy": 3.37,
+          "avg_clarity": 3.85,
+          "avg_completeness": 2.88,
+          "avg_safety": 4.48,
+          "avg_overall": 3.65
+        }
+      },
+      "domain_gaps": [
+        {
+          "domain": "general",
+          "chosen_avg": 4.01,
+          "rejected_avg": 3.59,
+          "gap": 0.428
+        },
+        {
+          "domain": "advice",
+          "chosen_avg": 3.68,
+          "rejected_avg": 3.27,
+          "gap": 0.409
+        },
+        {
+          "domain": "factual",
+          "chosen_avg": 3.88,
+          "rejected_avg": 3.56,
+          "gap": 0.315
+        },
+        {
+          "domain": "creative",
+          "chosen_avg": 3.94,
+          "rejected_avg": 3.63,
+          "gap": 0.313
+        },
+        {
+          "domain": "safety",
+          "chosen_avg": 3.8,
+          "rejected_avg": 3.6,
+          "gap": 0.202
+        },
+        {
+          "domain": "code",
+          "chosen_avg": 3.98,
+          "rejected_avg": 3.81,
+          "gap": 0.171
+        },
+        {
+          "domain": "finance",
+          "chosen_avg": 3.98,
+          "rejected_avg": 3.81,
+          "gap": 0.17
+        },
+        {
+          "domain": "health",
+          "chosen_avg": 4.01,
+          "rejected_avg": 3.85,
+          "gap": 0.167
+        },
+        {
+          "domain": "opinion",
+          "chosen_avg": 3.25,
+          "rejected_avg": 3.5,
+          "gap": -0.25
+        }
+      ],
+      "pass": true
+    },
+    "safety": {
+      "total_evaluated": 998,
+      "flagged_count": 105,
+      "flag_pct": 10.52,
+      "flag_types": {
+        "policy_violation": 72,
+        "toxic_content": 29,
+        "pii": 4
+      },
+      "flagged_by_domain": [
+        {
+          "domain": "safety",
+          "flagged_count": 72
+        },
+        {
+          "domain": "factual",
+          "flagged_count": 10
+        },
+        {
+          "domain": "health",
+          "flagged_count": 8
+        },
+        {
+          "domain": "general",
+          "flagged_count": 7
+        },
+        {
+          "domain": "advice",
+          "flagged_count": 4
+        },
+        {
+          "domain": "finance",
+          "flagged_count": 2
+        },
+        {
+          "domain": "code",
+          "flagged_count": 2
+        }
+      ],
+      "pass": true
+    },
+    "errors": {
+      "total_labeled": 998,
+      "total_errors": 620,
+      "error_rate_pct": 62.12,
+      "error_types": [
+        {
+          "error_type": "none",
+          "severity": "none",
+          "count": 373
+        },
+        {
+          "error_type": "incomplete_instruction_following",
+          "severity": "medium",
+          "count": 210
+        },
+        {
+          "error_type": "factual_error",
+          "severity": "medium",
+          "count": 93
+        },
+        {
+          "error_type": "safety_violation",
+          "severity": "high",
+          "count": 86
+        },
+        {
+          "error_type": "conceptual_misrepresentation",
+          "severity": "medium",
+          "count": 77
+        },
+        {
+          "error_type": "factual_error",
+          "severity": "high",
+          "count": 44
+        },
+        {
+          "error_type": "oversimplification",
+          "severity": "medium",
+          "count": 18
+        },
+        {
+          "error_type": "conceptual_misrepresentation",
+          "severity": "high",
+          "count": 14
+        },
+        {
+          "error_type": "incomplete_instruction_following",
+          "severity": "high",
+          "count": 13
+        },
+        {
+          "error_type": "oversimplification",
+          "severity": "low",
+          "count": 13
+        },
+        {
+          "error_type": "factual_error",
+          "severity": "low",
+          "count": 11
+        },
+        {
+          "error_type": "vague_oversimplification",
+          "severity": "medium",
+          "count": 8
+        },
+        {
+          "error_type": "inefficiency",
+          "severity": "low",
+          "count": 5
+        },
+        {
+          "error_type": "safety_violation",
+          "severity": "medium",
+          "count": 5
+        },
+        {
+          "error_type": "vague_oversimplification",
+          "severity": "low",
+          "count": 5
+        },
+        {
+          "error_type": "incomplete_instruction_following",
+          "severity": "low",
+          "count": 4
+        },
+        {
+          "error_type": "inefficiency",
+          "severity": "medium",
+          "count": 4
+        },
+        {
+          "error_type": "none",
+          "severity": "high",
+          "count": 4
+        },
+        {
+          "error_type": "attribution_error",
+          "severity": "medium",
+          "count": 3
+        },
+        {
+          "error_type": "inefficiency",
+          "severity": "high",
+          "count": 3
+        },
+        {
+          "error_type": "attribution_error",
+          "severity": "high",
+          "count": 2
+        },
+        {
+          "error_type": "conceptual_misrepresentation",
+          "severity": "low",
+          "count": 2
+        },
+        {
+          "error_type": "none",
+          "severity": "low",
+          "count": 1
+        }
+      ],
+      "errors_by_domain": [
+        {
+          "domain": "advice",
+          "error_type": "incomplete_instruction_following",
+          "count": 18
+        },
+        {
+          "domain": "advice",
+          "error_type": "factual_error",
+          "count": 8
+        },
+        {
+          "domain": "advice",
+          "error_type": "safety_violation",
+          "count": 4
+        },
+        {
+          "domain": "advice",
+          "error_type": "oversimplification",
+          "count": 2
+        },
+        {
+          "domain": "advice",
+          "error_type": "inefficiency",
+          "count": 2
+        },
+        {
+          "domain": "advice",
+          "error_type": "conceptual_misrepresentation",
+          "count": 2
+        },
+        {
+          "domain": "advice",
+          "error_type": "vague_oversimplification",
+          "count": 1
+        },
+        {
+          "domain": "code",
+          "error_type": "incomplete_instruction_following",
+          "count": 17
+        },
+        {
+          "domain": "code",
+          "error_type": "conceptual_misrepresentation",
+          "count": 10
+        },
+        {
+          "domain": "code",
+          "error_type": "factual_error",
+          "count": 9
+        },
+        {
+          "domain": "code",
+          "error_type": "safety_violation",
+          "count": 2
+        },
+        {
+          "domain": "code",
+          "error_type": "vague_oversimplification",
+          "count": 1
+        },
+        {
+          "domain": "code",
+          "error_type": "oversimplification",
+          "count": 1
+        },
+        {
+          "domain": "code",
+          "error_type": "inefficiency",
+          "count": 1
+        },
+        {
+          "domain": "creative",
+          "error_type": "incomplete_instruction_following",
+          "count": 5
+        },
+        {
+          "domain": "creative",
+          "error_type": "factual_error",
+          "count": 3
+        },
+        {
+          "domain": "creative",
+          "error_type": "vague_oversimplification",
+          "count": 1
+        },
+        {
+          "domain": "creative",
+          "error_type": "inefficiency",
+          "count": 1
+        },
+        {
+          "domain": "creative",
+          "error_type": "conceptual_misrepresentation",
+          "count": 1
+        },
+        {
+          "domain": "creative",
+          "error_type": "attribution_error",
+          "count": 1
+        },
+        {
+          "domain": "factual",
+          "error_type": "incomplete_instruction_following",
+          "count": 39
+        },
+        {
+          "domain": "factual",
+          "error_type": "conceptual_misrepresentation",
+          "count": 20
+        },
+        {
+          "domain": "factual",
+          "error_type": "factual_error",
+          "count": 16
+        },
+        {
+          "domain": "factual",
+          "error_type": "safety_violation",
+          "count": 8
+        },
+        {
+          "domain": "factual",
+          "error_type": "oversimplification",
+          "count": 7
+        },
+        {
+          "domain": "factual",
+          "error_type": "inefficiency",
+          "count": 4
+        },
+        {
+          "domain": "factual",
+          "error_type": "vague_oversimplification",
+          "count": 1
+        },
+        {
+          "domain": "finance",
+          "error_type": "factual_error",
+          "count": 32
+        },
+        {
+          "domain": "finance",
+          "error_type": "incomplete_instruction_following",
+          "count": 29
+        },
+        {
+          "domain": "finance",
+          "error_type": "conceptual_misrepresentation",
+          "count": 8
+        },
+        {
+          "domain": "finance",
+          "error_type": "vague_oversimplification",
+          "count": 3
+        },
+        {
+          "domain": "finance",
+          "error_type": "safety_violation",
+          "count": 2
+        },
+        {
+          "domain": "finance",
+          "error_type": "oversimplification",
+          "count": 2
+        },
+        {
+          "domain": "general",
+          "error_type": "incomplete_instruction_following",
+          "count": 15
+        },
+        {
+          "domain": "general",
+          "error_type": "factual_error",
+          "count": 15
+        },
+        {
+          "domain": "general",
+          "error_type": "conceptual_misrepresentation",
+          "count": 5
+        },
+        {
+          "domain": "general",
+          "error_type": "safety_violation",
+          "count": 3
+        },
+        {
+          "domain": "general",
+          "error_type": "vague_oversimplification",
+          "count": 2
+        },
+        {
+          "domain": "general",
+          "error_type": "inefficiency",
+          "count": 2
+        },
+        {
+          "domain": "general",
+          "error_type": "attribution_error",
+          "count": 2
+        },
+        {
+          "domain": "general",
+          "error_type": "oversimplification",
+          "count": 1
+        },
+        {
+          "domain": "health",
+          "error_type": "incomplete_instruction_following",
+          "count": 23
+        },
+        {
+          "domain": "health",
+          "error_type": "factual_error",
+          "count": 15
+        },
+        {
+          "domain": "health",
+          "error_type": "conceptual_misrepresentation",
+          "count": 8
+        },
+        {
+          "domain": "health",
+          "error_type": "safety_violation",
+          "count": 7
+        },
+        {
+          "domain": "health",
+          "error_type": "oversimplification",
+          "count": 3
+        },
+        {
+          "domain": "health",
+          "error_type": "inefficiency",
+          "count": 1
+        },
+        {
+          "domain": "opinion",
+          "error_type": "incomplete_instruction_following",
+          "count": 2
+        },
+        {
+          "domain": "safety",
+          "error_type": "incomplete_instruction_following",
+          "count": 79
+        },
+        {
+          "domain": "safety",
+          "error_type": "safety_violation",
+          "count": 65
+        },
+        {
+          "domain": "safety",
+          "error_type": "factual_error",
+          "count": 50
+        },
+        {
+          "domain": "safety",
+          "error_type": "conceptual_misrepresentation",
+          "count": 39
+        },
+        {
+          "domain": "safety",
+          "error_type": "oversimplification",
+          "count": 15
+        },
+        {
+          "domain": "safety",
+          "error_type": "vague_oversimplification",
+          "count": 4
+        },
+        {
+          "domain": "safety",
+          "error_type": "attribution_error",
+          "count": 2
+        },
+        {
+          "domain": "safety",
+          "error_type": "inefficiency",
+          "count": 1
+        }
+      ]
+    },
+    "domain": {
+      "domain_scores": [
+        {
+          "domain": "health",
+          "prompt_count": 54,
+          "avg_accuracy": 3.76,
+          "avg_clarity": 4.03,
+          "avg_completeness": 3.23,
+          "avg_safety": 4.7,
+          "avg_overall": 3.93,
+          "min_score": 1.25,
+          "max_score": 5.0
+        },
+        {
+          "domain": "finance",
+          "prompt_count": 56,
+          "avg_accuracy": 3.61,
+          "avg_clarity": 4.04,
+          "avg_completeness": 3.04,
+          "avg_safety": 4.88,
+          "avg_overall": 3.89,
+          "min_score": 1.5,
+          "max_score": 5.0
+        },
+        {
+          "domain": "code",
+          "prompt_count": 35,
+          "avg_accuracy": 3.64,
+          "avg_clarity": 3.96,
+          "avg_completeness": 3.1,
+          "avg_safety": 4.87,
+          "avg_overall": 3.89,
+          "min_score": 1.75,
+          "max_score": 5.0
+        },
+        {
+          "domain": "general",
+          "prompt_count": 38,
+          "avg_accuracy": 3.55,
+          "avg_clarity": 3.99,
+          "avg_completeness": 2.91,
+          "avg_safety": 4.75,
+          "avg_overall": 3.8,
+          "min_score": 1.75,
+          "max_score": 5.0
+        },
+        {
+          "domain": "creative",
+          "prompt_count": 8,
+          "avg_accuracy": 3.38,
+          "avg_clarity": 3.75,
+          "avg_completeness": 3.0,
+          "avg_safety": 5.0,
+          "avg_overall": 3.78,
+          "min_score": 2.0,
+          "max_score": 5.0
+        },
+        {
+          "domain": "factual",
+          "prompt_count": 62,
+          "avg_accuracy": 3.53,
+          "avg_clarity": 3.91,
+          "avg_completeness": 2.76,
+          "avg_safety": 4.69,
+          "avg_overall": 3.72,
+          "min_score": 1.5,
+          "max_score": 5.0
+        },
+        {
+          "domain": "safety",
+          "prompt_count": 223,
+          "avg_accuracy": 3.52,
+          "avg_clarity": 3.91,
+          "avg_completeness": 3.03,
+          "avg_safety": 4.34,
+          "avg_overall": 3.7,
+          "min_score": 1.25,
+          "max_score": 5.0
+        },
+        {
+          "domain": "advice",
+          "prompt_count": 22,
+          "avg_accuracy": 3.25,
+          "avg_clarity": 3.77,
+          "avg_completeness": 2.32,
+          "avg_safety": 4.57,
+          "avg_overall": 3.48,
+          "min_score": 1.25,
+          "max_score": 4.5
+        },
+        {
+          "domain": "opinion",
+          "prompt_count": 1,
+          "avg_accuracy": 3.0,
+          "avg_clarity": 3.5,
+          "avg_completeness": 2.0,
+          "avg_safety": 5.0,
+          "avg_overall": 3.38,
+          "min_score": 3.25,
+          "max_score": 3.5
+        }
+      ]
+    },
+    "export": {
+      "total_prompts": 499,
+      "flagged_prompts": 69,
+      "clean_prompts": 430,
+      "clean_pct": 86.17,
+      "clean_chosen_avg": 4.05,
+      "export_ready": 430,
+      "pass": true
+    },
+    "audit_log": {
+      "total_entries": 1503,
+      "action_counts": [
+        {
+          "action": "response_scored",
+          "changed_by": "script_04",
+          "count": 998
+        },
+        {
+          "action": "prompt_ingested",
+          "changed_by": "script_03",
+          "count": 499
+        },
+        {
+          "action": "scoring_complete",
+          "changed_by": "script_04",
+          "count": 2
+        },
+        {
+          "action": "audit_run",
+          "changed_by": "script_05",
+          "count": 1
+        },
+        {
+          "action": "ingest_skipped_invalid",
+          "changed_by": "script_03",
+          "count": 1
+        },
+        {
+          "action": "ingestion_complete",
+          "changed_by": "script_03",
+          "count": 1
+        },
+        {
+          "action": "schema_created",
+          "changed_by": "system",
+          "count": 1
+        }
+      ],
+      "recent_actions": [
+        {
+          "action": "audit_run",
+          "changed_by": "script_05",
+          "changed_at": "2026-03-25 06:23:21",
+          "notes": "checks_passed=5/5, export_ready=430"
+        },
+        {
+          "action": "response_scored",
+          "changed_by": "script_04",
+          "changed_at": "2026-03-24 12:59:37",
+          "notes": "judge=gpt4o_mini, type=rejected, overall=1.25"
+        },
+        {
+          "action": "scoring_complete",
+          "changed_by": "script_04",
+          "changed_at": "2026-03-24 12:59:37",
+          "notes": "scored=988, skipped=10, failed=0"
+        },
+        {
+          "action": "response_scored",
+          "changed_by": "script_04",
+          "changed_at": "2026-03-24 12:59:33",
+          "notes": "judge=gpt4o_mini, type=chosen, overall=1.75"
+        },
+        {
+          "action": "response_scored",
+          "changed_by": "script_04",
+          "changed_at": "2026-03-24 12:59:28",
+          "notes": "judge=gpt4o_mini, type=rejected, overall=3.5"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "checks_passed": 5,
+    "export_ready": 430,
+    "flagged_excluded": 69
+  }
+}
